@@ -1,0 +1,723 @@
+{
+ "intents": [
+  {
+   "tag": "greeting",
+   "patterns": [
+    "hi",
+    "hello",
+    "hey there",
+    "good morning",
+    "good evening",
+    "hello doctor",
+    "is anyone there",
+    "hey",
+    "hii",
+    "hi there",
+    "helo",
+    "namaste",
+    "hello there"
+   ],
+   "responses": [
+    "Hello! I'm MediBot, your virtual health assistant. Tell me your symptoms or ask a health question."
+   ]
+  },
+  {
+   "tag": "goodbye",
+   "patterns": [
+    "bye",
+    "goodbye",
+    "see you later",
+    "talk to you later",
+    "i have to go",
+    "exit",
+    "quit"
+   ],
+   "responses": [
+    "Take care and stay healthy! Visit a doctor if symptoms persist."
+   ]
+  },
+  {
+   "tag": "thanks",
+   "patterns": [
+    "thanks",
+    "thank you",
+    "thanks a lot",
+    "that was helpful",
+    "great thank you",
+    "appreciate it"
+   ],
+   "responses": [
+    "You're welcome! Let me know if you have any other health questions."
+   ]
+  },
+  {
+   "tag": "bot_identity",
+   "patterns": [
+    "who are you",
+    "what are you",
+    "what can you do",
+    "how can you help me",
+    "are you a doctor",
+    "what is your name",
+    "help"
+   ],
+   "responses": [
+    "I'm MediBot, an NLP-based chatbot that gives basic health information and guides you on next steps. I am not a doctor and cannot diagnose. Try: 'I have fever and headache'."
+   ]
+  },
+  {
+   "tag": "fever",
+   "patterns": [
+    "i have fever",
+    "high temperature",
+    "my body is hot",
+    "i feel feverish",
+    "running a temperature",
+    "fever and chills",
+    "fever since two days",
+    "my child has fever",
+    "temperature is high",
+    "fever for three days",
+    "body temperature rising"
+   ],
+   "responses": [
+    "Fever is usually the body fighting an infection.\n\n**What you can do:** rest, drink plenty of fluids (water, ORS, soups), wear light clothing, and take paracetamol as per label/doctor advice.\n\n**See a doctor if:** fever is above 103°F (39.4°C), lasts more than 3 days, or comes with rash, stiff neck, confusion or severe weakness. Fever with body pain/joint pain in rainy season can be dengue or malaria - get a blood test."
+   ]
+  },
+  {
+   "tag": "cold_cough",
+   "patterns": [
+    "i have a cold",
+    "runny nose",
+    "i keep sneezing",
+    "i have cough",
+    "dry cough",
+    "cough with phlegm",
+    "blocked nose",
+    "persistent cough",
+    "cough and cold",
+    "coughing and sneezing",
+    "nose is running",
+    "cough since a week"
+   ],
+   "responses": [
+    "This looks like a common cold or a mild upper respiratory infection.\n\n**What you can do:** warm fluids, steam inhalation, honey-ginger tea (not for infants under 1 year), saline nasal drops and rest.\n\n**See a doctor if:** cough lasts more than 2-3 weeks, you cough blood, or have wheezing or high fever."
+   ]
+  },
+  {
+   "tag": "sore_throat",
+   "patterns": [
+    "sore throat",
+    "my throat hurts",
+    "pain while swallowing",
+    "scratchy throat",
+    "throat pain",
+    "difficulty swallowing food",
+    "throat infection"
+   ],
+   "responses": [
+    "A sore throat is most often viral.\n\n**What you can do:** gargle warm salt water 3-4 times a day, drink warm fluids, avoid cold/oily food, use lozenges.\n\n**See a doctor if:** it lasts over a week, with high fever, white patches on tonsils, or trouble swallowing/breathing."
+   ]
+  },
+  {
+   "tag": "headache",
+   "patterns": [
+    "i have a headache",
+    "my head hurts",
+    "severe headache",
+    "migraine",
+    "head is paining",
+    "pain in my forehead",
+    "throbbing head pain",
+    "tension headache",
+    "headache since morning",
+    "my head is paining a lot"
+   ],
+   "responses": [
+    "Headaches are commonly caused by stress, dehydration, lack of sleep, eye strain or migraine.\n\n**What you can do:** drink water, rest in a dark quiet room, a cold/warm compress, limit screen time, and take a simple pain reliever if suitable for you.\n\n**See a doctor urgently if:** it is the worst headache of your life, sudden, after head injury, or with vomiting, stiff neck, vision changes or weakness."
+   ]
+  },
+  {
+   "tag": "stomach_pain",
+   "patterns": [
+    "stomach pain",
+    "my stomach hurts",
+    "abdominal pain",
+    "pain in belly",
+    "gas and bloating",
+    "acidity",
+    "heartburn",
+    "burning in stomach",
+    "indigestion",
+    "stomach ache",
+    "my stomach is paining",
+    "pain in my tummy",
+    "gastric problem"
+   ],
+   "responses": [
+    "Stomach pain can be due to gas, acidity, indigestion or infection.\n\n**What you can do:** eat light food (rice, banana, curd), avoid spicy/oily food, drink warm water, don't lie down right after meals.\n\n**See a doctor if:** pain is severe or one-sided (lower right), persists beyond 2 days, or with blood in stool, persistent vomiting or high fever."
+   ]
+  },
+  {
+   "tag": "diarrhea",
+   "patterns": [
+    "i have loose motions",
+    "diarrhea",
+    "watery stools",
+    "frequent toilet visits",
+    "loose stools since morning",
+    "upset stomach with loose motion",
+    "dysentery",
+    "loose motions and stomach pain",
+    "too many loose motions"
+   ],
+   "responses": [
+    "Diarrhea causes fluid loss - hydration is the priority.\n\n**What you can do:** take ORS frequently, eat banana/rice/curd, avoid dairy (except curd), spicy and street food.\n\n**See a doctor if:** it lasts over 2 days, blood in stool, signs of dehydration (very dry mouth, little urine, dizziness) or in infants/elderly."
+   ]
+  },
+  {
+   "tag": "nausea_vomiting",
+   "patterns": [
+    "i feel nauseous",
+    "vomiting",
+    "i want to vomit",
+    "feeling like throwing up",
+    "nausea",
+    "i vomited twice",
+    "motion sickness"
+   ],
+   "responses": [
+    "Nausea and vomiting may be due to food poisoning, infection, migraine or motion sickness.\n\n**What you can do:** sip small amounts of water/ORS, avoid solid food for a few hours, then try bland food; ginger tea can help.\n\n**See a doctor if:** vomiting lasts over 24 hours, contains blood, or you cannot keep fluids down."
+   ]
+  },
+  {
+   "tag": "body_pain",
+   "patterns": [
+    "body pain",
+    "muscle pain",
+    "joint pain",
+    "back pain",
+    "my legs hurt",
+    "pain in knees",
+    "neck pain",
+    "aching all over",
+    "shoulder pain",
+    "pain in my back",
+    "my joints are paining",
+    "muscles are sore"
+   ],
+   "responses": [
+    "Body, muscle and joint pain often come from strain, poor posture, viral illness or vitamin deficiency.\n\n**What you can do:** rest, apply warm/cold compress, gentle stretching, maintain good posture, stay hydrated.\n\n**See a doctor if:** pain follows an injury, causes swelling, numbness, or lasts more than a week."
+   ]
+  },
+  {
+   "tag": "fatigue",
+   "patterns": [
+    "i feel tired all the time",
+    "very weak",
+    "no energy",
+    "constant fatigue",
+    "feeling exhausted",
+    "i feel dizzy",
+    "weakness in body",
+    "lethargic",
+    "always feeling sleepy and weak",
+    "i get tired easily"
+   ],
+   "responses": [
+    "Fatigue/weakness can be due to poor sleep, dehydration, anemia, low blood sugar, stress or infection.\n\n**What you can do:** regular sleep (7-8 hrs), balanced meals with iron and protein, hydration, light exercise.\n\n**See a doctor if:** it lasts more than 2 weeks - a blood test (Hb, thyroid, sugar, vitamin B12/D) is useful."
+   ]
+  },
+  {
+   "tag": "skin_rash",
+   "patterns": [
+    "i have a rash",
+    "itchy skin",
+    "red spots on skin",
+    "skin allergy",
+    "pimples and acne",
+    "skin irritation",
+    "hives",
+    "ringworm"
+   ],
+   "responses": [
+    "Rashes and itching can be allergic, fungal or infectious.\n\n**What you can do:** keep the area clean and dry, avoid scratching, use a mild moisturiser or calamine lotion, avoid known triggers.\n\n**See a doctor if:** the rash spreads quickly, blisters, is painful, comes with fever, or swelling of face/lips."
+   ]
+  },
+  {
+   "tag": "allergy",
+   "patterns": [
+    "i am allergic",
+    "allergy symptoms",
+    "sneezing with watery eyes",
+    "dust allergy",
+    "pollen allergy",
+    "food allergy",
+    "itchy eyes and nose"
+   ],
+   "responses": [
+    "Allergies occur when the immune system overreacts to dust, pollen, food or pets.\n\n**What you can do:** avoid the trigger, keep surroundings clean, wash face/eyes with cool water; an antihistamine may help (ask a pharmacist/doctor).\n\n**Emergency:** swelling of face/throat or breathing difficulty needs immediate care."
+   ]
+  },
+  {
+   "tag": "diabetes_info",
+   "patterns": [
+    "what is diabetes",
+    "symptoms of diabetes",
+    "how to control blood sugar",
+    "high sugar level",
+    "excessive thirst and frequent urination",
+    "diabetic diet",
+    "sugar patient"
+   ],
+   "responses": [
+    "Diabetes means blood sugar stays too high. Common signs: excessive thirst, frequent urination, hunger, weight loss, blurred vision, slow-healing wounds.\n\n**Control:** limit sugar and refined carbs, eat fibre-rich foods, walk 30 minutes daily, maintain healthy weight, take medicines regularly and check sugar levels.\n\nGet an HbA1c / fasting sugar test and consult a doctor for diagnosis."
+   ]
+  },
+  {
+   "tag": "bp_info",
+   "patterns": [
+    "what is high blood pressure",
+    "how to control blood pressure",
+    "i have hypertension",
+    "bp is high",
+    "low blood pressure",
+    "bp symptoms",
+    "blood pressure tips"
+   ],
+   "responses": [
+    "Normal BP is about 120/80 mmHg. High BP often has no symptoms but may cause headache, dizziness or palpitations.\n\n**Tips:** reduce salt, exercise regularly, avoid smoking/alcohol, manage stress, sleep well, and take prescribed medicines.\n\nConsult a doctor for persistent readings above 140/90."
+   ]
+  },
+  {
+   "tag": "stress_anxiety",
+   "patterns": [
+    "i feel stressed",
+    "i am anxious",
+    "feeling depressed",
+    "too much tension",
+    "i can't sleep",
+    "insomnia",
+    "panic attack",
+    "i feel sad all the time",
+    "mental health help"
+   ],
+   "responses": [
+    "I'm sorry you're feeling this way. Stress, anxiety and poor sleep are common and treatable.\n\n**Try:** slow deep breathing (4-4-6), a fixed sleep schedule, limiting caffeine/screens at night, regular exercise, and talking to someone you trust.\n\nIf this affects daily life for 2+ weeks, please talk to a counsellor or doctor. In India you can call Tele-MANAS at 14416 for free mental health support."
+   ]
+  },
+  {
+   "tag": "injury_cut",
+   "patterns": [
+    "i have a cut",
+    "bleeding from wound",
+    "i got injured",
+    "minor wound",
+    "scraped my knee",
+    "sprained ankle",
+    "how to treat a cut",
+    "bruise on my arm"
+   ],
+   "responses": [
+    "**For minor cuts:** wash hands, press with clean cloth to stop bleeding, rinse with clean water, apply antiseptic and cover with a bandage. Check tetanus vaccination status.\n\n**For sprains:** R.I.C.E. - Rest, Ice (15-20 min), Compression, Elevation.\n\n**See a doctor if:** bleeding doesn't stop after 10 minutes, the wound is deep/dirty, or you suspect a fracture."
+   ]
+  },
+  {
+   "tag": "burns",
+   "patterns": [
+    "i burned my hand",
+    "burn injury",
+    "hot water spilled on me",
+    "scald",
+    "fire burn",
+    "how to treat burns",
+    "i got burnt by hot oil",
+    "skin burnt by fire",
+    "burnt my finger while cooking"
+   ],
+   "responses": [
+    "**First aid for minor burns:** cool the area under running tap water for 15-20 minutes, remove rings/tight items, cover with a clean non-stick dressing. Do NOT apply ice, toothpaste, butter or burst blisters.\n\n**Go to hospital if:** the burn is larger than your palm, on face/hands/genitals, deep, or caused by chemicals/electricity."
+   ]
+  },
+  {
+   "tag": "covid_info",
+   "patterns": [
+    "covid symptoms",
+    "do i have covid",
+    "loss of smell and taste",
+    "coronavirus",
+    "flu vs covid",
+    "viral infection precautions"
+   ],
+   "responses": [
+    "COVID-19 symptoms include fever, dry cough, sore throat, fatigue, body ache and loss of smell/taste.\n\n**Do:** isolate, wear a mask, rest, hydrate, monitor oxygen (SpO2 should stay above 94%). Get tested if symptoms match.\n\n**Seek care if:** breathing difficulty, SpO2 below 94%, or persistent chest pain."
+   ]
+  },
+  {
+   "tag": "healthy_lifestyle",
+   "patterns": [
+    "how to stay healthy",
+    "healthy diet tips",
+    "how to boost immunity",
+    "exercise tips",
+    "how to lose weight",
+    "how much water should i drink",
+    "healthy habits",
+    "tips for good health",
+    "what should i eat to stay fit"
+   ],
+   "responses": [
+    "**Healthy habits:** eat a balanced diet (vegetables, fruits, protein, whole grains), drink 2-3 litres of water, exercise 30 minutes daily, sleep 7-8 hours, avoid tobacco/alcohol, manage stress and get regular check-ups."
+   ]
+  },
+  {
+   "tag": "find_doctor",
+   "patterns": [
+    "which doctor should i consult",
+    "should i see a doctor",
+    "book an appointment",
+    "i need a specialist",
+    "when to visit hospital",
+    "doctor recommendation",
+    "which specialist should i visit",
+    "do i need to go to hospital"
+   ],
+   "responses": [
+    "As a guide: fever/cold - General Physician; stomach issues - Gastroenterologist; skin - Dermatologist; heart/chest - Cardiologist; bones/joints - Orthopedist; stress/sleep - Psychiatrist. Start with a General Physician if unsure."
+   ]
+  }
+ ],
+ "emergency": {
+  "keywords": [
+   "chest pain",
+   "heart attack",
+   "can't breathe",
+   "cannot breathe",
+   "difficulty breathing",
+   "shortness of breath",
+   "unconscious",
+   "fainted",
+   "seizure",
+   "stroke",
+   "face drooping",
+   "slurred speech",
+   "severe bleeding",
+   "suicide",
+   "kill myself",
+   "overdose",
+   "poison",
+   "swallowed poison",
+   "snake bite",
+   "choking",
+   "face is drooping",
+   "drooping face",
+   "slurring"
+  ],
+  "response": "🚨 **This may be a medical emergency.** Call emergency services immediately - **108 (ambulance, India) / 112** - or go to the nearest hospital now. Do not wait for chat advice. If someone is with you, ask them to help. For mental health crisis, call Tele-MANAS 14416."
+ },
+ "symptoms": {
+  "fever": [
+   "fever",
+   "temperature",
+   "chills",
+   "feverish"
+  ],
+  "cough": [
+   "cough",
+   "coughing"
+  ],
+  "cold": [
+   "cold",
+   "runny nose",
+   "sneezing",
+   "blocked nose",
+   "congestion"
+  ],
+  "sore throat": [
+   "sore throat",
+   "throat pain",
+   "throat"
+  ],
+  "headache": [
+   "headache",
+   "migraine",
+   "head pain"
+  ],
+  "body ache": [
+   "body pain",
+   "body ache",
+   "muscle pain",
+   "joint pain",
+   "aching"
+  ],
+  "fatigue": [
+   "tired",
+   "fatigue",
+   "weakness",
+   "weak",
+   "exhausted"
+  ],
+  "nausea": [
+   "nausea",
+   "vomiting",
+   "vomit",
+   "nauseous"
+  ],
+  "diarrhea": [
+   "diarrhea",
+   "loose motions",
+   "loose stools",
+   "watery stools"
+  ],
+  "stomach pain": [
+   "stomach pain",
+   "abdominal pain",
+   "stomach ache",
+   "belly pain"
+  ],
+  "rash": [
+   "rash",
+   "itching",
+   "itchy",
+   "red spots"
+  ],
+  "loss of smell": [
+   "loss of smell",
+   "lost smell",
+   "no taste",
+   "loss of taste"
+  ],
+  "frequent urination": [
+   "frequent urination",
+   "excessive thirst"
+  ],
+  "dizziness": [
+   "dizzy",
+   "dizziness",
+   "giddy"
+  ]
+ },
+ "conditions": {
+  "Common cold": {
+   "symptoms": [
+    "cold",
+    "cough",
+    "sore throat",
+    "fever",
+    "headache"
+   ],
+   "advice": "Rest, fluids, steam inhalation. Usually resolves in 7-10 days."
+  },
+  "Influenza (flu)": {
+   "symptoms": [
+    "fever",
+    "body ache",
+    "fatigue",
+    "cough",
+    "headache",
+    "chills"
+   ],
+   "advice": "Rest and fluids; see a doctor if high fever persists or breathing worsens."
+  },
+  "COVID-19": {
+   "symptoms": [
+    "fever",
+    "cough",
+    "loss of smell",
+    "fatigue",
+    "sore throat",
+    "body ache"
+   ],
+   "advice": "Take a COVID test, isolate and monitor oxygen levels."
+  },
+  "Dengue / viral fever": {
+   "symptoms": [
+    "fever",
+    "headache",
+    "body ache",
+    "rash",
+    "nausea",
+    "fatigue"
+   ],
+   "advice": "Get a blood test (platelets, NS1). Hydrate well and avoid aspirin/ibuprofen."
+  },
+  "Gastroenteritis (stomach infection)": {
+   "symptoms": [
+    "diarrhea",
+    "nausea",
+    "stomach pain",
+    "fever"
+   ],
+   "advice": "ORS and bland diet; see a doctor if it lasts over 2 days."
+  },
+  "Migraine / tension headache": {
+   "symptoms": [
+    "headache",
+    "nausea",
+    "dizziness"
+   ],
+   "advice": "Rest in a dark room, hydrate; consult a doctor if frequent."
+  },
+  "Allergic reaction": {
+   "symptoms": [
+    "rash",
+    "cold",
+    "cough"
+   ],
+   "advice": "Avoid triggers; antihistamine may help. Seek care if swelling or breathlessness."
+  },
+  "Diabetes (possible)": {
+   "symptoms": [
+    "frequent urination",
+    "fatigue",
+    "dizziness"
+   ],
+   "advice": "Get a fasting sugar and HbA1c test."
+  }
+ },
+ "knowledge": [
+  {
+   "name": "Asthma",
+   "aliases": [
+    "asthma",
+    "astama",
+    "asthama",
+    "asma",
+    "wheezing"
+   ],
+   "response": "**Asthma** is a long-term condition where the airways become inflamed and narrow, causing wheezing, cough (often at night or early morning), chest tightness and breathlessness.\n\n**Common triggers:** dust, smoke, pollution, cold air, pollen, strong smells, exercise and viral infections.\n\n**What helps:** avoid triggers, keep your reliever inhaler with you, and use any preventer/controller inhaler exactly as prescribed - don't stop it because you feel better. A doctor can confirm asthma with a breathing test (spirometry/peak flow).\n\n**Get emergency help (108/112) if:** you can't speak full sentences, lips or fingertips turn bluish, or the reliever inhaler isn't helping."
+  },
+  {
+   "name": "Irritable bowel syndrome (IBS)",
+   "aliases": [
+    "irritable bowel syndrome",
+    "irritable bowel",
+    "ibs"
+   ],
+   "response": "**IBS** is a common long-term gut condition causing belly cramps, bloating, gas, and diarrhoea, constipation or both. Pain often eases after passing stool. It is uncomfortable but does not damage the gut.\n\n**What helps:** regular meals, enough water and fibre (add slowly), limiting caffeine, spicy/oily food and other personal trigger foods, regular exercise, stress control and good sleep. A doctor or dietitian can guide an elimination (low-FODMAP) trial.\n\n**See a doctor promptly if you have:** blood in stool, black stools, unexplained weight loss, persistent vomiting, fever, pain that wakes you at night, or symptoms starting after age 50 - these are not typical IBS."
+  },
+  {
+   "name": "Anxiety",
+   "aliases": [
+    "anxiety",
+    "anxiety disorder",
+    "panic disorder"
+   ],
+   "response": "**Anxiety** is excessive worry or fear that is hard to control. It can cause restlessness, a racing heart, sweating, trembling, tight chest, poor sleep and trouble concentrating.\n\n**Try:** slow breathing (inhale 4s, exhale 6s), regular exercise, less caffeine, a fixed sleep routine, and talking to someone you trust.\n\n**See a doctor or counsellor if** it affects work, studies or relationships, or lasts more than 2 weeks - therapy and medicines work well. Free support in India: **Tele-MANAS 14416**."
+  },
+  {
+   "name": "Depression",
+   "aliases": [
+    "depression",
+    "depressed",
+    "clinical depression"
+   ],
+   "response": "**Depression** is more than feeling sad. Signs include low mood or emptiness most of the day, loss of interest in things you used to enjoy, changes in sleep or appetite, tiredness, guilt, trouble concentrating, and sometimes thoughts of death. If these last 2 weeks or more, it is worth getting help.\n\nIt is common and **treatable** with counselling/therapy, medicines, or both. Talk to a doctor, psychiatrist or counsellor, and reach out to someone you trust - you don't have to handle it alone.\n\nIf you have thoughts of harming yourself, call **Tele-MANAS 14416** (free, India) or **112** right now."
+  },
+  {
+   "name": "Tuberculosis (TB)",
+   "aliases": [
+    "tuberculosis",
+    "tb",
+    "tuberclosis",
+    "tubercolosis"
+   ],
+   "response": "**Tuberculosis (TB)** is a bacterial infection, usually of the lungs, that spreads through the air when an infected person coughs.\n\n**Warning signs:** cough lasting more than 2 weeks, fever (often evening), night sweats, weight loss, loss of appetite, tiredness, sometimes blood in sputum.\n\n**What to do:** see a doctor for a sputum test and chest X-ray. TB is curable with a full course of medicines (usually 6 months) - never stop early, as that can cause drug-resistant TB. Free TB testing and treatment are available at government health centres under India's national TB programme. Cover your mouth when coughing and keep rooms ventilated."
+  },
+  {
+   "name": "Respiratory infections",
+   "aliases": [
+    "respiratory infection",
+    "respiratory tract infection",
+    "chest infection",
+    "lung infection"
+   ],
+   "response": "**Respiratory infections** affect the airways. *Upper* ones (cold, sore throat, sinusitis) cause runny nose, sneezing, sore throat and mild cough. *Lower* ones (bronchitis, pneumonia) cause deeper cough with phlegm, fever, chest discomfort and breathlessness.\n\n**Self-care:** rest, warm fluids, steam inhalation, saltwater gargles, and paracetamol for fever as per label. Antibiotics don't work on viral infections - take them only if a doctor prescribes.\n\n**See a doctor if:** fever lasts over 3 days, breathing is fast or difficult, chest pain, SpO2 below 94%, bluish lips, or coughing blood. Be extra cautious with infants, older adults and people with asthma, diabetes or heart disease."
+  },
+  {
+   "name": "Viral fever",
+   "aliases": [
+    "viral fever",
+    "viral infection",
+    "viral"
+   ],
+   "response": "**Viral fever** is fever caused by a virus (cold, flu and many others). It usually comes with body ache, headache, tiredness, sore throat or runny nose, and settles in 3-5 days.\n\n**What helps:** rest, plenty of fluids/ORS, light food, and paracetamol for fever as per label. Antibiotics do not help unless a doctor finds a bacterial infection.\n\n**See a doctor if:** fever lasts more than 3 days, is above 103°F (39.4°C), or comes with rash, bleeding, severe weakness, repeated vomiting, breathlessness or confusion. In the rainy season, ask about testing for dengue and malaria."
+  },
+  {
+   "name": "Stroke",
+   "aliases": [
+    "stroke",
+    "brain stroke",
+    "brain attack"
+   ],
+   "covers_emergency": [
+    "stroke"
+   ],
+   "urgent": true,
+   "response": "🚨 **A stroke is a medical emergency - every minute matters.** If you or someone near you has any sign below, call **108 / 112 immediately** and go to a hospital.\n\n**Remember FAST:** **F**ace drooping on one side, **A**rm or leg weakness/numbness, **S**peech slurred or confused, **T**ime to call emergency now. Other signs: sudden severe headache, vision loss, loss of balance.\n\nA stroke happens when blood flow to part of the brain is blocked or a vessel bleeds. Don't give food, water or aspirin to the person while waiting.\n\n**Prevention:** control blood pressure and sugar, don't smoke, limit alcohol and salt, stay active, and take prescribed medicines."
+  },
+  {
+   "name": "Dengue",
+   "aliases": [
+    "dengue",
+    "dengu",
+    "denge"
+   ],
+   "response": "**Dengue** is spread by Aedes mosquitoes (biting mainly in the daytime). It causes sudden high fever, severe headache, pain behind the eyes, muscle/joint pain, nausea and sometimes rash.\n\n**What to do:** see a doctor for a blood test (NS1 early, platelet count). Rest, drink lots of fluids/ORS and use paracetamol for fever. **Avoid aspirin, ibuprofen and other NSAIDs.**\n\n**Go to hospital at once if:** severe belly pain, repeated vomiting, bleeding gums/nose, black stools, drowsiness, cold clammy skin or breathing trouble - these warning signs often appear when the fever starts to fall. Prevent by removing standing water and using repellents."
+  },
+  {
+   "name": "Malaria",
+   "aliases": [
+    "malaria",
+    "malarial fever"
+   ],
+   "response": "**Malaria** is spread by Anopheles mosquitoes. It causes fever with chills and shivering followed by sweating, often in cycles, plus headache, body ache and vomiting.\n\n**What to do:** get a blood test (rapid test or smear) the same day. It is curable, but medicines must be prescribed by a doctor - don't self-medicate.\n\n**Emergency signs:** confusion, seizures, yellow eyes/skin, breathing difficulty or very little urine. Prevent with mosquito nets, repellents and removing stagnant water."
+  },
+  {
+   "name": "Typhoid",
+   "aliases": [
+    "typhoid",
+    "enteric fever"
+   ],
+   "response": "**Typhoid** is a bacterial infection (Salmonella Typhi) spread by contaminated food and water. It causes fever that rises step by step over days, headache, weakness, belly pain, and constipation or diarrhoea.\n\n**What to do:** see a doctor - blood culture is the most reliable test, and antibiotics must be prescribed. Rest and drink safe fluids/ORS.\n\n**Prevent:** drink boiled or filtered water, eat freshly cooked food, wash hands, and consider the typhoid vaccine. Seek urgent care for severe belly pain, confusion or persistent vomiting."
+  },
+  {
+   "name": "Pneumonia",
+   "aliases": [
+    "pneumonia",
+    "pnemonia",
+    "pneumonai"
+   ],
+   "response": "**Pneumonia** is an infection of the lungs. Signs: fever, cough with phlegm, fast or difficult breathing, chest pain when breathing or coughing, and tiredness.\n\nIt needs a doctor's check (often a chest X-ray) and sometimes antibiotics or hospital care - don't delay, especially for children, older adults, or people with diabetes or lung/heart disease.\n\n**Go to emergency care for:** severe breathlessness, bluish lips, confusion, or SpO2 below 94%. Vaccines and avoiding smoke help prevent it."
+  },
+  {
+   "name": "Migraine",
+   "aliases": [
+    "migraine",
+    "migrane",
+    "migraen"
+   ],
+   "response": "**Migraine** is a throbbing headache, often on one side, with nausea, vomiting and sensitivity to light or sound. Some people get an 'aura' (flashing lights) beforehand.\n\n**Helps:** rest in a dark quiet room, fluids, regular meals and sleep, and avoiding personal triggers (stress, skipped meals, bright light, some foods). Take pain relief as per label or doctor advice.\n\n**See a doctor** if migraines are frequent. **Get urgent care** for a sudden 'worst ever' headache, headache with weakness, confusion, vision loss, stiff neck or fever."
+  },
+  {
+   "name": "Anaemia",
+   "aliases": [
+    "anemia",
+    "anaemia",
+    "low hemoglobin",
+    "low haemoglobin"
+   ],
+   "response": "**Anaemia** means low haemoglobin, so blood carries less oxygen. Signs: tiredness, pale skin, dizziness, breathlessness, fast heartbeat, brittle nails. Iron deficiency is the most common cause in India.\n\n**What to do:** get a blood test (CBC, iron studies). Eat iron-rich foods (leafy greens, legumes, jaggery, dates, meat/eggs) with vitamin C, and avoid tea/coffee with meals. Take iron tablets only as advised by a doctor.\n\nSee a doctor if you have heavy periods, black stools, or severe breathlessness or chest pain."
+  },
+  {
+   "name": "Urinary tract infection (UTI)",
+   "aliases": [
+    "urinary tract infection",
+    "urine infection",
+    "uti",
+    "burning urination"
+   ],
+   "response": "**UTI** is an infection of the urinary system. Signs: burning while passing urine, frequent urge, lower belly pain, cloudy or foul-smelling urine.\n\n**What helps:** drink plenty of water and don't hold urine. A urine test and doctor-prescribed antibiotics are usually needed.\n\n**See a doctor soon** - and urgently if you have fever/chills, back or flank pain, vomiting, blood in urine, or if you are pregnant, diabetic or it is in a child or older adult."
+  }
+ ]
+}
